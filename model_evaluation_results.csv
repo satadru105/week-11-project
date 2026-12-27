@@ -1,0 +1,4 @@
+Segment,Sample_Size,DT_Baseline_Acc,RF_Accuracy,Precision,Recall,F1_Score,ROC_AUC,Best_Params
+Segment 0,103,0.8846,0.8846,0.9086,0.8846,0.8949,0.9167,"{'max_depth': 3, 'min_samples_split': 2, 'n_estimators': 50}"
+Segment 1,148,0.973,0.973,0.9775,0.973,0.974,1.0,"{'max_depth': 5, 'min_samples_split': 5, 'n_estimators': 100}"
+Segment 2,249,0.9841,0.9683,0.9762,0.9683,0.9702,0.9971,"{'max_depth': 5, 'min_samples_split': 2, 'n_estimators': 200}"
